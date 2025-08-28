@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sourav-sahoo2005/NewsMonkey/static/css/main.57826790.css",
+    "main.js": "/sourav-sahoo2005/NewsMonkey/static/js/main.b61d1aaa.js",
+    "static/js/453.b2157c12.chunk.js": "/sourav-sahoo2005/NewsMonkey/static/js/453.b2157c12.chunk.js",
+    "index.html": "/sourav-sahoo2005/NewsMonkey/index.html",
+    "main.57826790.css.map": "/sourav-sahoo2005/NewsMonkey/static/css/main.57826790.css.map",
+    "main.b61d1aaa.js.map": "/sourav-sahoo2005/NewsMonkey/static/js/main.b61d1aaa.js.map",
+    "453.b2157c12.chunk.js.map": "/sourav-sahoo2005/NewsMonkey/static/js/453.b2157c12.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57826790.css",
+    "static/js/main.b61d1aaa.js"
+  ]
+}

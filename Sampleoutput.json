@@ -1,0 +1,240 @@
+{
+    "status": "ok",
+    "totalResults": 34,
+    "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "CNBC"
+        },
+        "author": "Alex Harring",
+        "title": "Futures tick lower after stocks tank on Trump's latest jab at Fed: Live updates - CNBC",
+        "description": "The three major indexes are coming off sharp declines in Monday's session.",
+        "url": "https://www.cnbc.com/2025/04/21/stock-market-today-live-updates.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108134393-17452694222025-04-21t203929z_2091071275_rc2k2ea6gkpo_rtrmadp_0_usa-stocks.jpeg?v=1745276086&w=1920&h=1080",
+        "publishedAt": "2025-04-21T22:21:00Z",
+        "content": "Stock futures sat near flat on Monday night following a rough day on Wall Street, as President Donald Trump's latest criticism of Federal Reserve Chair Jerome Powell drove up uncertainty.\r\nFutures ti… [+1952 chars]"
+      },
+      {
+        "source": {
+          "id": "the-washington-post",
+          "name": "The Washington Post"
+        },
+        "author": "Julian Mark",
+        "title": "Justice Dept. asks judge to ‘thaw’ Google’s search monopoly by forcing Chrome sale - The Washington Post",
+        "description": "A federal trial over what steps Google needs to take to remedy its internet search monopoly opened in Washington.",
+        "url": "https://www.washingtonpost.com/technology/2025/04/21/google-chrome-monopoly-justice-department/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/M2W4S35O4IDMKHTNO6OXHDY4RU.jpg&w=1440",
+        "publishedAt": "2025-04-21T21:43:18Z",
+        "content": "The Justice Department on Monday argued before a federal judge in Washington that Google should be forced to divest its Chrome web browser and make other major changes to its business to break up wha… [+3336 chars]"
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "Darlene Superville",
+        "title": "Trump says gray skies for the White House Easter egg roll mean no worries about sunburn - AP News",
+        "description": "President Donald Trump says overcast weather for the annual White House Easter egg roll means no one has to worry about getting sunburned. More than 40,000 people were expected to participate in Monday's event. Children used wooden spoons to guide colorfully …",
+        "url": "https://apnews.com/article/trump-melania-easter-egg-roll-lawn-04b318bdb89097e2c9f9f3fda45ac1be",
+        "urlToImage": "https://dims.apnews.com/dims4/default/7790f82/2147483647/strip/true/crop/5799x3262+0+302/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9c%2F7d%2F1c130b365b581d5666a41cd7b21a%2F73705686498b47968408dd8285187048",
+        "publishedAt": "2025-04-21T20:57:00Z",
+        "content": "WASHINGTON (AP) President Donald Trump welcomed tens of thousands of people Monday to the White House Easter egg roll, saying the overcast weather meant no one would have to worry about getting sunbu… [+3252 chars]"
+      },
+      {
+        "source": {
+          "id": "nbc-news",
+          "name": "NBC News"
+        },
+        "author": "Dennis Romero",
+        "title": "Involuntary collection of defaulted student loans to resume, Education Department says - NBC News",
+        "description": "The U.S. Department of Education on Monday said it's restarting \"involuntary\" repayment of federal student loans that are in default.",
+        "url": "https://www.nbcnews.com/news/us-news/involuntary-collection-defaulted-student-loans-resume-education-depart-rcna202270",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-04/250408-DOE-aa-129-e6aae0.jpg",
+        "publishedAt": "2025-04-21T20:44:51Z",
+        "content": "The U.S. Department of Education on Monday said it's restarting \"involuntary\" repayment of federal student loans that are in default.\r\nThe payments were paused during the first term of President Dona… [+1328 chars]"
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "Associated Press",
+        "title": "Homeland Security Secretary Noem’s purse stolen at DC restaurant, officials say - AP News",
+        "description": "Homeland Security Secretary Kristi Noem’s purse was stolen at a Washington, D.C., restaurant on Easter night. The Department didn’t specify what was stolen but said in an email that the thief took about $3,000 in cash, as well as Noem’s keys, driver’s license…",
+        "url": "https://apnews.com/article/homeland-security-secretary-robbed-kristi-noem-ff0d68474c3a6bbd2ce496453a9215ab",
+        "urlToImage": "https://dims.apnews.com/dims4/default/a3d72a9/2147483647/strip/true/crop/3330x1873+0+177/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F41%2F22%2Ff14d2669b91df2cd7fe84c503d75%2F464e8820d5b24f468b97030a39a34e78",
+        "publishedAt": "2025-04-21T20:35:00Z",
+        "content": "WASHINGTON (AP) Homeland Security Secretary Kristi Noems purse was stolen at a Washington, D.C. restaurant Sunday night, according to department officials.\r\nThe department in an email said Noem had m… [+659 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Barron's"
+        },
+        "author": "Barron's",
+        "title": "Tesla Stock Is Falling. Odometer Lawsuit, Earnings Loom Over Shares. - Barron's",
+        "description": null,
+        "url": "https://www.barrons.com/articles/tesla-stock-price-earnings-odmoter-lawsuit-71c72bfd",
+        "urlToImage": null,
+        "publishedAt": "2025-04-21T20:22:00Z",
+        "content": null
+      },
+      {
+        "source": {
+          "id": "abc-news",
+          "name": "ABC News"
+        },
+        "author": "ABC News",
+        "title": "Nadine Menendez, wife of former Sen. Bob Menendez, found guilty in federal bribery trial - ABC News",
+        "description": null,
+        "url": "https://abcnews.go.com/US/bob-menendez-wife-nadine-menendez-verdict-bribery-trial/story?id\\\\u003d120923404",
+        "urlToImage": null,
+        "publishedAt": "2025-04-21T20:12:34Z",
+        "content": null
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "Sheikh Saaliq",
+        "title": "Vance and Modi meet in New Delhi to discuss trade deal and avoid US tariffs - AP News",
+        "description": "U.S. Vice President JD Vance has held talks with Indian Prime Minister Narendra Modi as New Delhi looks to avoid U.S. tariffs, negotiate a bilateral trade deal with Washington and strengthen ties with the Trump administration. Vance is on a largely personal f…",
+        "url": "https://apnews.com/article/jd-vance-india-modi-tariffs-trump-trade-036864827d8ec04745512e185e94d1f8",
+        "urlToImage": "https://dims.apnews.com/dims4/default/655bfbd/2147483647/strip/true/crop/5210x2931+0+298/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe1%2Fd8%2Fa18dc32bb0008d382e2229cab53b%2F7bec985120204c3abb87a1eeda96943e",
+        "publishedAt": "2025-04-21T19:44:00Z",
+        "content": "NEW DELHI (AP) U.S. Vice President JD Vance held talks with Indian Prime Minister Narendra Modi on Monday as New Delhi looks to avoid American tariffs, negotiate a bilateral trade deal with Washingto… [+6384 chars]"
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "Bridget Brown, Sam Burdette, Carley Petesch, Michael Warren, Curtis Yee",
+        "title": "Live updates: Dow drops 1,000 points amid worries about Trump’s trade war and criticism of the Fed - AP News",
+        "description": "Harvard University is suing President Donald Trump's administration to halt a federal freeze on more than $2.2 billion in grants.",
+        "url": "https://apnews.com/live/donald-trump-news-updates-4-21-2025",
+        "urlToImage": "https://dims.apnews.com/dims4/default/bec86b8/2147483647/strip/true/crop/5348x3008+0+278/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb6%2F64%2F0a80eb50cbade2d3612394906126%2F672601d8223d4e788ec6e504d08a844f",
+        "publishedAt": "2025-04-21T19:02:00Z",
+        "content": "Has the Trump admin made any comments on the 12th Amendment in regard to running for a third term?\r\nHey, Henry. Thanks for writing in. Last month, Trump made comments to NBC News about methods he cou… [+1740 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "The Ringer"
+        },
+        "author": null,
+        "title": "The Playoffs Are Here! Game 1 Takeaways With Howard Beck and Series Breakdowns With Steve Jones Jr. - The Ringer",
+        "description": "What up, Beck? Zach and Howard dive into the major story lines from the playoff frenzy (00:59), including the game of the weekend in Denver (23:29). Then, Steve Jones Jr. joins the show for some in-depth&#8230;",
+        "url": "https://www.theringer.com/podcasts/the-zach-lowe-show/2025/04/21/the-playoffs-are-here-game-1-takeaways-with-howard-beck-and-series-breakdowns-with-steve-jones-jr",
+        "urlToImage": "https://wp.theringer.com/wp-content/uploads/2025/04/cropped-DENVER-NUGGETS-VS-LA-CLIPPERS-NBA-scaled-1.jpg",
+        "publishedAt": "2025-04-21T18:58:14Z",
+        "content": "What up, Beck? Zach and Howard dive into the major story lines from the playoff frenzy (00:59), including the game of the weekend in Denver (23:29). Then, Steve Jones Jr. joins the show for some in-d… [+120 chars]"
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "Nicole Winfield",
+        "title": "Pope Francis, first Latin American pontiff who ministered with a charming, humble style, dies at 88 - AP News",
+        "description": "Pope Francis has died at age 88. The first Latin American pontiff charmed the world with his humble style and concern for the poor. But he alienated conservatives with critiques of capitalism and climate change. From his election, the Argentine-born Jorge Mar…",
+        "url": "https://apnews.com/article/vatican-pope-francis-dead-01ca7d73c3c48d25fd1504ba076e2e2a",
+        "urlToImage": "https://dims.apnews.com/dims4/default/477f539/2147483647/strip/true/crop/512x288+0+27/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa8%2F42%2F22d62bf3d7a63c52245157d3f02e%2F7ffaa421181d48248c92a5f34b12b4c1",
+        "publishedAt": "2025-04-21T18:52:00Z",
+        "content": "VATICAN CITY (AP) Pope Francis, historys first Latin American pontiff who charmed the world with his humble style and concern for the poor but alienated conservatives with critiques of capitalism and… [+21671 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Gizmodo.com"
+        },
+        "author": "Passant Rabie",
+        "title": "NASA Confirms 70-Year-Old Astronaut Don Pettit Is Doing Well Despite Looking Frail After Landing - Gizmodo",
+        "description": "The astronaut celebrated his birthday with a return to Earth after seven months on the ISS.",
+        "url": "https://gizmodo.com/nasa-confirms-70-year-old-astronaut-don-pettit-is-doing-well-despite-looking-frail-after-landing-2000592134",
+        "urlToImage": "https://gizmodo.com/app/uploads/2025/04/astronaut-don-pettit.jpeg",
+        "publishedAt": "2025-04-21T18:30:32Z",
+        "content": "NASA’s oldest serving astronaut returned to Earth on Saturday following a 7-month mission on board the International Space Station (ISS). Don Pettit marked his 70th birthday with a special homecoming… [+3775 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Variety"
+        },
+        "author": "Clayton Davis",
+        "title": "Academy Sets New Oscars Rules for 2025: You Need to Watch All Nominated Films to Vote in a Category - Variety",
+        "description": "Oscars have announced its key dates, rules for the casting award, a shortlist for cinematography and AI guidelines.",
+        "url": "https://variety.com/2025/film/awards/oscars-2026-key-dates-casting-rules-ai-1236374012/",
+        "urlToImage": "https://variety.com/wp-content/uploads/2020/02/oscars-placeholder.jpg?w=1000&h=563&crop=1",
+        "publishedAt": "2025-04-21T18:00:00Z",
+        "content": "The Academy of Motion Picture Arts and Sciences has approved new awards rules, updated campaign promotional regulations and key dates for the upcoming 98th Oscars.\r\nThe nominations voting period will… [+8546 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "NASA"
+        },
+        "author": "NASA Science Editorial Team",
+        "title": "NASA’s Lucy Spacecraft Images Asteroid Donaldjohanson - NASA Science (.gov)",
+        "description": "In its second asteroid encounter, NASA’s Lucy spacecraft obtained a close look at a uniquely shaped fragment of an asteroid that formed about 150 million",
+        "url": "https://science.nasa.gov/image-article/nasas-lucy-spacecraft-images-asteroid-donaldjohanson/",
+        "urlToImage": "https://assets.science.nasa.gov/content/dam/science/missions/lucy/djencounter_movie_release_v2.gif",
+        "publishedAt": "2025-04-21T17:56:57Z",
+        "content": "In its second asteroid encounter, NASAs Lucy spacecraft obtained a close look at a uniquely shaped fragment of an asteroid that formed about 150 million years ago. The spacecraft has begun returning … [+4038 chars]"
+      },
+      {
+        "source": {
+          "id": "associated-press",
+          "name": "Associated Press"
+        },
+        "author": "The Associated Press",
+        "title": "FACT FOCUS: Examining RFK Jr.'s claims about measles, autism and diet as head of HHS - AP News",
+        "description": "Health Secretary Robert F. Kennedy Jr. has made sweeping changes to the Department of Health and Human Services in just a few months at the helm. The changes have been celebrated by his followers and supporters of President Donald Trump. But scientists and pu…",
+        "url": "https://apnews.com/article/rfk-vaccines-autism-measles-obesity-food-dye-f26089856550e978d28fd25b653d8103",
+        "urlToImage": "https://dims.apnews.com/dims4/default/d21e9bc/2147483647/strip/true/crop/6000x3375+0+312/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe7%2Ff8%2Fe34b90a96d5e1f8f19e06fd361bf%2F0e7ae2947c9248248ab6875432c28e8e",
+        "publishedAt": "2025-04-21T17:49:00Z",
+        "content": "WASHINGTON (AP) In just two months as the federal health secretary, Robert F. Kennedy Jr. has made sweeping changes to the Department of Health and Human Services and its priorities. \r\nHes dismissed … [+10280 chars]"
+      },
+      {
+        "source": {
+          "id": "the-verge",
+          "name": "The Verge"
+        },
+        "author": "Emma Roth",
+        "title": "Bluesky is adding blue checks for ‘authentic and notable’ accounts - The Verge",
+        "description": "Bluesky is rolling out a blue checkmark verification for “authentic and notable accounts,” building on the decentralized network’s self-verification system.",
+        "url": "https://www.theverge.com/news/652687/bluesky-blue-checks-verification-authentic-notable-accounts",
+        "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK133_BLUESKY__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "publishedAt": "2025-04-21T17:46:28Z",
+        "content": "The decentralized social network will also let trusted organizations verify users affiliated with them.\r\nThe decentralized social network will also let trusted organizations verify users affiliated w… [+1495 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Deadline"
+        },
+        "author": "Mike Fleming Jr",
+        "title": "'Sinners' Star Michael B. Jordan On Another Hit With Ryan Coogler - Deadline",
+        "description": "Michael B. Jordan and Ryan Coogler kept their track record intact as Sinners outkicked the coverage with a U.S. box office start of $48 million.",
+        "url": "http://deadline.com/2025/04/sinners-michael-b-jordan-fully-fleshed-twin-breaking-off-pieces-of-his-past-fuels-another-ryan-coogler-triumph-1236372960/",
+        "urlToImage": "https://deadline.com/wp-content/uploads/2025/04/rev-1-GRC-TRL2-006r_High_Res_JPEG.jpeg?w=1024",
+        "publishedAt": "2025-04-21T17:43:00Z",
+        "content": "EXCLUSIVE: Michael B. Jordan and Ryan Coogler kept intact their impeccable track record together as the elevated genre film Sinnersoutkicked the tracking coverage with a domestic gross of $48 million… [+15369 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "NPR"
+        },
+        "author": "",
+        "title": "Exclusive: The White House is looking to replace Pete Hegseth as defense secretary - NPR",
+        "description": "The White House has begun the process of looking for a new secretary of defense, according to a U.S. official who was not authorized to speak publicly.",
+        "url": "https://www.npr.org/2025/04/21/nx-s1-5371312/trump-white-house-pete-hegseth-defense-department",
+        "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5180x2914+0+0/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F50%2F9b%2F4c844fd74a9fba31fd301a046258%2Fgettyimages-2211267281.jpg",
+        "publishedAt": "2025-04-21T17:22:51Z",
+        "content": "The White House has begun the process of looking for a new secretary of defense, according to a U.S. official who was not authorized to speak publicly. \r\nThis comes as Defense Secretary Pete Hegseth … [+1047 chars]"
+      }
+    ]
+  }

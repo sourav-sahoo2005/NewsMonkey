@@ -20,7 +20,7 @@ export default class App extends Component {
 
 
   render() {
-    let apikey = "ccc7ecee0d714df3ac7131cc74346e90"
+    let apikey = "c925f0f0032642dcb6f271341c598842"
     const categories = [
       'general',
       'business',

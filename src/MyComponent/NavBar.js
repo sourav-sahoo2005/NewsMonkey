@@ -7,9 +7,9 @@ export default class NavBar extends Component {
     return (
       <nav className="navbar navbar-expand-lg " style={{ backgroundColor: "#fc5e03", color: "white" }}>
         <div className="container-fluid">
-        <img src="./MonkeyLogo-removebg-preview.png" alt="" width="30" height="24" class="d-inline-block align-text-top"/>
+        {/* <img src="./MonkeyLogo-removebg-preview.png" alt="" width="30" height="24" class="d-inline-block align-text-top"/> */}
 
-          <Link className="navbar-brand" style={{ fontWeight: "700", fontSize: "28px" }} to="/">NewsMonkey</Link>
+          <Link className="navbar-brand" style={{ fontWeight: "700", fontSize: "28px" }} to="/">NewsStream</Link>
           <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span className="navbar-toggler-icon"></span>
           </button>
